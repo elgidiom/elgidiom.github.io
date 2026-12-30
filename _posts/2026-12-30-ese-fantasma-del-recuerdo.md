@@ -14,7 +14,7 @@ Como si estuviera persiguiendo fantasmas. Ese fantasma del recuerdo tuyo, que no
 
 Las montañas de tierra seca, mi hermano levantando el polvo de la tierra con las manos, el sonido del mediodía en mi piel marrón. La risa de la señora Carmen, todas esas cosas que ahora me llegan como tempestades.
 
-Estuve ahí mirando ese mango reposar por días y precipitarse con las flores del roble que caen dando vueltecitas. ¿A qué va todo esto? Solo soy un hombre intentando recordar por qué escribo, por qué gasto mi tiempo intentando conquistar lo sublime, algo que dure más que un suspiro y pueda ser un suspiro para alguien.
+Estuve ahí mirando ese mango reposar por días y precipitarse con las flores del cedro que caen dando vueltecitas. ¿A qué va todo esto? Solo soy un hombre intentando recordar por qué escribo, por qué gasto mi tiempo intentando conquistar lo sublime, algo que dure más que un suspiro y pueda ser un suspiro para alguien.
 
 Me siento culpable, pero la culpa no enmendará nada, ni devolverá ninguna lágrima que haya sido derramada. Aun así, de vez en cuando miro el cielo buscando redimirme. Es tarde. La luna ha sabido amarillarse y no entiende de plegarias humanas. Sabrás vivir así, van cantando los bochós a mi oído en las mañanas.
 
